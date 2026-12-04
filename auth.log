@@ -1,0 +1,21 @@
+Dec  4 08:01:12 srv-web sshd[1021]: Accepted password for admin from 10.0.0.5 port 50122 ssh2
+Dec  4 08:15:03 srv-web sshd[1102]: Failed password for root from 185.220.101.4 port 40112 ssh2
+Dec  4 08:15:05 srv-web sshd[1103]: Failed password for root from 185.220.101.4 port 40114 ssh2
+Dec  4 08:15:07 srv-web sshd[1104]: Failed password for root from 185.220.101.4 port 40116 ssh2
+Dec  4 08:15:09 srv-web sshd[1105]: Failed password for root from 185.220.101.4 port 40118 ssh2
+Dec  4 08:15:11 srv-web sshd[1106]: Failed password for root from 185.220.101.4 port 40120 ssh2
+Dec  4 08:15:13 srv-web sshd[1107]: Failed password for root from 185.220.101.4 port 40122 ssh2
+Dec  4 08:20:01 srv-web sshd[1201]: Failed password for invalid user test from 45.95.147.12 port 33001 ssh2
+Dec  4 08:20:03 srv-web sshd[1202]: Failed password for invalid user oracle from 45.95.147.12 port 33003 ssh2
+Dec  4 08:20:05 srv-web sshd[1203]: Failed password for invalid user postgres from 45.95.147.12 port 33005 ssh2
+Dec  4 08:20:07 srv-web sshd[1204]: Failed password for invalid user ubuntu from 45.95.147.12 port 33007 ssh2
+Dec  4 08:20:09 srv-web sshd[1205]: Failed password for invalid user guest from 45.95.147.12 port 33009 ssh2
+Dec  4 09:02:44 srv-web sshd[1301]: Failed password for imen from 10.0.0.8 port 51000 ssh2
+Dec  4 09:02:50 srv-web sshd[1302]: Accepted password for imen from 10.0.0.8 port 51002 ssh2
+Dec  4 10:30:00 srv-web sshd[1401]: Failed password for deploy from 91.240.118.20 port 44000 ssh2
+Dec  4 10:30:02 srv-web sshd[1402]: Failed password for deploy from 91.240.118.20 port 44002 ssh2
+Dec  4 10:30:04 srv-web sshd[1403]: Failed password for deploy from 91.240.118.20 port 44004 ssh2
+Dec  4 10:30:06 srv-web sshd[1404]: Failed password for deploy from 91.240.118.20 port 44006 ssh2
+Dec  4 10:30:08 srv-web sshd[1405]: Failed password for deploy from 91.240.118.20 port 44008 ssh2
+Dec  4 10:30:15 srv-web sshd[1406]: Accepted password for deploy from 91.240.118.20 port 44010 ssh2
+Dec  4 10:31:00 srv-web sudo:   deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/bin/bash
